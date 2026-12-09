@@ -10,6 +10,6 @@ on:
 
 jobs:
   lint:
-    uses: kube-the-home/github-actions/.github/workflows/helm-lint.yaml@e1948c0c9a9afef21bca34e054b2871aaa87d142 # v1.6.7
+    uses: kube-the-home/github-actions/.github/workflows/helm-lint.yaml@ec89477d97d87d0f785c2920e0581ad2924f06d3 # v1.6.8
     with:
       chart_path: charts/aspire-dashboard
